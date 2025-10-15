@@ -1,0 +1,26 @@
+{
+  "name": "cache-headers",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node --loader ts-node/esm cache-headers-demo.ts"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Samuuil/cache-headers.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/Samuuil/cache-headers/issues"
+  },
+  "homepage": "https://github.com/Samuuil/cache-headers#readme",
+  "devDependencies": {
+    "ts-node": "^10.9.2",
+    "typescript": "^5.9.3"
+  }
+}
